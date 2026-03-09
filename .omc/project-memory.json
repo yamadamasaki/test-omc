@@ -31,9 +31,153 @@
   "directoryMap": {},
   "hotPaths": [
     {
+      "path": "src/components/DiagramCanvas.tsx",
+      "accessCount": 15,
+      "lastAccessed": 1773022133292,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 14,
+      "lastAccessed": 1773022002416,
+      "type": "directory"
+    },
+    {
+      "path": "src/hooks/useDiagram.ts",
+      "accessCount": 14,
+      "lastAccessed": 1773022132650,
+      "type": "file"
+    },
+    {
+      "path": "src/components/CustomNode.tsx",
+      "accessCount": 10,
+      "lastAccessed": 1773022141021,
+      "type": "file"
+    },
+    {
+      "path": "src/App.tsx",
+      "accessCount": 8,
+      "lastAccessed": 1773021879752,
+      "type": "file"
+    },
+    {
+      "path": "src/types/index.ts",
+      "accessCount": 8,
+      "lastAccessed": 1773022133158,
+      "type": "file"
+    },
+    {
+      "path": "src",
+      "accessCount": 8,
+      "lastAccessed": 1773022140200,
+      "type": "directory"
+    },
+    {
+      "path": "src/components/CustomEdge.tsx",
+      "accessCount": 7,
+      "lastAccessed": 1773022141233,
+      "type": "file"
+    },
+    {
+      "path": "src/components/Toolbar.tsx",
+      "accessCount": 6,
+      "lastAccessed": 1773021879510,
+      "type": "file"
+    },
+    {
+      "path": "src/hooks/useDiagram.test.ts",
+      "accessCount": 6,
+      "lastAccessed": 1773022140566,
+      "type": "file"
+    },
+    {
       "path": "CLAUDE.md",
+      "accessCount": 5,
+      "lastAccessed": 1773021791398,
+      "type": "file"
+    },
+    {
+      "path": "src/context/DiagramContext.tsx",
+      "accessCount": 5,
+      "lastAccessed": 1773021877940,
+      "type": "file"
+    },
+    {
+      "path": "src/main.tsx",
+      "accessCount": 5,
+      "lastAccessed": 1773021880033,
+      "type": "file"
+    },
+    {
+      "path": "src/test/setup.ts",
+      "accessCount": 4,
+      "lastAccessed": 1773021870545,
+      "type": "file"
+    },
+    {
+      "path": "src/components/CustomNode.module.css",
+      "accessCount": 4,
+      "lastAccessed": 1773021876855,
+      "type": "file"
+    },
+    {
+      "path": "src/index.css",
+      "accessCount": 3,
+      "lastAccessed": 1773021748560,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 3,
+      "lastAccessed": 1773021870105,
+      "type": "file"
+    },
+    {
+      "path": "src/test/App.test.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1773021871043,
+      "type": "file"
+    },
+    {
+      "path": "src/components/Toolbar.module.css",
+      "accessCount": 3,
+      "lastAccessed": 1773021877284,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.json",
+      "accessCount": 2,
+      "lastAccessed": 1773021929726,
+      "type": "file"
+    },
+    {
+      "path": "vite.config.ts",
       "accessCount": 1,
-      "lastAccessed": 1772970648431,
+      "lastAccessed": 1773020946623,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.app.json",
+      "accessCount": 1,
+      "lastAccessed": 1773020984542,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "accessCount": 1,
+      "lastAccessed": 1773020986434,
+      "type": "file"
+    },
+    {
+      "path": "index.html",
+      "accessCount": 1,
+      "lastAccessed": 1773020988184,
+      "type": "file"
+    },
+    {
+      "path": "src/vite-env.d.ts",
+      "accessCount": 1,
+      "lastAccessed": 1773021076570,
       "type": "file"
     }
   ],

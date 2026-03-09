@@ -1,0 +1,33 @@
+.node {
+  background: #ffffff;
+  border: 2px solid #6366f1;
+  border-radius: 8px;
+  padding: 10px 16px;
+  min-width: 80px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e1e2e;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.node:hover {
+  border-color: #4f46e5;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.label {
+  user-select: none;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #6366f1;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e1e2e;
+  outline: none;
+  text-align: center;
+}
